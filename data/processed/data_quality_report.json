@@ -1,0 +1,58 @@
+{
+  "raw_row_counts": {
+    "orders.csv": 813135,
+    "ad_clicks.csv": 804876,
+    "ad_impressions.csv": 30821,
+    "campaigns.csv": 411,
+    "restaurants.csv": 1080,
+    "sessions.csv": 4920,
+    "calendar.csv": 1638,
+    "total_raw_rows": 1656881
+  },
+  "clean_row_counts": {
+    "fact_orders": 811935,
+    "fact_ad_clicks": 804876,
+    "fact_ad_impressions": 30821,
+    "dim_campaign": 411,
+    "dim_restaurant": 1080,
+    "fact_sessions": 4920,
+    "dim_calendar": 1638
+  },
+  "anomalies_detected_and_remediated": {
+    "duplicate_order_rows_removed": 1200,
+    "city_alias_orders_normalized": {
+      "New Delhi": 102,
+      "Calcutta": 100,
+      "Bangalore": 86,
+      "Bombay": 81
+    },
+    "orders_with_null_customer_id": 397,
+    "pre_campaign_window_clicks": {
+      "count": 368,
+      "spend_inr": 3560.54
+    },
+    "pre_campaign_window_impressions": {
+      "campaign_days": 271,
+      "impressions": 15400
+    },
+    "daily_budget_soft_cap_overspend_campaign_days": 1408
+  },
+  "quality_assertions": {
+    "pk_unique_orders": true,
+    "pk_unique_clicks": true,
+    "pk_unique_restaurants": true,
+    "pk_unique_campaigns": true,
+    "pk_unique_impressions": true,
+    "not_null_orders_critical": true,
+    "not_null_clicks_critical": true,
+    "fk_orders_to_restaurants": true,
+    "fk_orders_to_cities": true,
+    "fk_clicks_to_campaigns": true,
+    "fk_impressions_to_campaigns": true,
+    "valid_order_date_range": true,
+    "non_negative_ad_spend": true,
+    "valid_order_amounts": true,
+    "valid_viewable_impressions": true
+  },
+  "all_checks_passed": true
+}
