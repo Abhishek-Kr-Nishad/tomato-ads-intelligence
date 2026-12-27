@@ -24,7 +24,7 @@ from src.metrics import (
     get_executive_kpis,
     get_weekly_trends,
 )
-from src.reporting import generate_cfo_memo_pdf
+from src.reporting import generate_cfo_memo_pdf, generate_full_report_pdf
 from src.root_cause import run_week21_investigation
 
 load_dotenv()
@@ -327,8 +327,18 @@ def main() -> None:
         st.markdown("---")
         st.markdown("### Executive Deliverables")
         memo_path = REPORTS_DIR / "tomato_ads_cfo_memo.pdf"
+        full_rep_path = REPORTS_DIR / "tomato_ads_full_report.pdf"
         if not memo_path.exists():
             generate_cfo_memo_pdf(memo_path)
+        if not full_rep_path.exists():
+            generate_full_report_pdf(memo_path, full_rep_path)
+        st.download_button(
+            "Download Full Assessment Report (PDF)",
+            data=full_rep_path.read_bytes(),
+            file_name="tomato_ads_full_report.pdf",
+            mime="application/pdf",
+            use_container_width=True,
+        )
         st.download_button(
             "Download 1-Page CFO Memo (PDF)",
             data=memo_path.read_bytes(),

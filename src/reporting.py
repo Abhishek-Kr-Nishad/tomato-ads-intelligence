@@ -12,6 +12,7 @@ from reportlab.lib.pagesizes import LETTER
 from reportlab.lib.styles import ParagraphStyle, getSampleStyleSheet
 from reportlab.lib.units import inch
 from reportlab.platypus import (
+    PageBreak,
     Paragraph,
     SimpleDocTemplate,
     Spacer,
@@ -19,6 +20,7 @@ from reportlab.platypus import (
     TableStyle,
 )
 
+from src.business_questions import run_all_business_questions
 from src.incrementality import run_incrementality_analysis
 from src.metrics import get_executive_kpis
 from src.root_cause import run_week21_investigation
@@ -359,6 +361,128 @@ def generate_cfo_memo_pdf(output_path: Path = REPORTS_DIR / "tomato_ads_cfo_memo
     return output_path
 
 
+def generate_full_report_pdf(
+    memo_path: Path = REPORTS_DIR / "tomato_ads_cfo_memo.pdf",
+    output_path: Path = REPORTS_DIR / "tomato_ads_full_report.pdf",
+) -> Path:
+    """
+    Generate the complete submission report PDF:
+      - Page 1: Exact One-Page CFO Memo (preserved via pypdf merge or matching layout)
+      - Page 2+: All 12 Portal Business Questions + Q13-Q15 & Reconciliation Summary
+    """
+    from pypdf import PdfWriter
+
+    memo_pdf = generate_cfo_memo_pdf(memo_path)
+    appendix_path = output_path.with_suffix(".appendix.pdf")
+    bq_df = run_all_business_questions(save_csv=True)
+
+    doc = SimpleDocTemplate(
+        str(appendix_path),
+        pagesize=LETTER,
+        leftMargin=0.42 * inch,
+        rightMargin=0.42 * inch,
+        topMargin=0.32 * inch,
+        bottomMargin=0.28 * inch,
+    )
+
+    tomato_red = colors.HexColor("#E23744")
+    dark_ink = colors.HexColor("#1C1C1C")
+    light_bg = colors.HexColor("#F8F9FA")
+    border_gray = colors.HexColor("#E0E0E0")
+    base = getSampleStyleSheet()
+
+    s_title = ParagraphStyle("AppTitle", parent=base["Normal"], fontName="Helvetica-Bold", fontSize=11.5, textColor=colors.white, leading=14)
+    s_sub = ParagraphStyle("AppSub", parent=base["Normal"], fontName="Helvetica", fontSize=7.5, textColor=colors.HexColor("#FFE5E7"), leading=9.5)
+    s_sec = ParagraphStyle("AppSec", parent=base["Normal"], fontName="Helvetica-Bold", fontSize=8.8, textColor=tomato_red, spaceBefore=3, spaceAfter=2)
+    s_th = ParagraphStyle("AppTH", parent=base["Normal"], fontName="Helvetica-Bold", fontSize=7.0, textColor=colors.white, leading=8.5)
+    s_td = ParagraphStyle("AppTD", parent=base["Normal"], fontName="Helvetica", fontSize=6.75, textColor=dark_ink, leading=8.2)
+    s_note = ParagraphStyle("AppNote", parent=base["Normal"], fontName="Helvetica", fontSize=7.0, textColor=dark_ink, leading=9.0)
+
+    story = []
+    hdr = Table(
+        [
+            [Paragraph("TOMATO ADS INTELLIGENCE — BUSINESS QUESTIONS & SQL RECONCILIATION", s_title)],
+            [Paragraph("All 12 Required Assessment Questions + Extended Questions (Q13–Q15)  |  Reconciled to sql/business_questions.sql", s_sub)],
+        ],
+        colWidths=[7.66 * inch],
+    )
+    hdr.setStyle(
+        TableStyle(
+            [
+                ("BACKGROUND", (0, 0), (-1, -1), tomato_red),
+                ("LEFTPADDING", (0, 0), (-1, -1), 9),
+                ("RIGHTPADDING", (0, 0), (-1, -1), 9),
+                ("TOPPADDING", (0, 0), (0, 0), 5),
+                ("BOTTOMPADDING", (0, 0), (0, 0), 1),
+                ("TOPPADDING", (0, 1), (0, 1), 0),
+                ("BOTTOMPADDING", (0, 1), (0, 1), 5),
+            ]
+        )
+    )
+    story.append(hdr)
+    story.append(Spacer(1, 3))
+    story.append(Paragraph("Portal Business Questions (Q01–Q12) & Extended Assessment Questions (Q13–Q15)", s_sec))
+
+    rows = [
+        [
+            Paragraph("ID", s_th),
+            Paragraph("Business Question", s_th),
+            Paragraph("Verified Result & Interpretation (DuckDB SQL)", s_th),
+        ]
+    ]
+    for _, r in bq_df.iterrows():
+        qid = f"<b>{r['question_id']}</b>" + ("<br/><font size='5.8'>(Portal)</font>" if str(r["portal_required"]) == "True" else "<br/><font size='5.8'>(Ext)</font>")
+        rows.append(
+            [
+                Paragraph(qid, s_td),
+                Paragraph(str(r["original_question"]), s_td),
+                Paragraph(f"{r['business_interpretation']}<br/><font color='#555555' size='6.0'>SQL: {r['actual_result']}</font>", s_td),
+            ]
+        )
+
+    tbl = Table(rows, colWidths=[0.48 * inch, 2.28 * inch, 4.90 * inch], repeatRows=1)
+    tbl.setStyle(
+        TableStyle(
+            [
+                ("BACKGROUND", (0, 0), (-1, 0), dark_ink),
+                ("ROWBACKGROUNDS", (0, 1), (-1, -1), [colors.white, light_bg]),
+                ("BOX", (0, 0), (-1, -1), 0.5, border_gray),
+                ("INNERGRID", (0, 0), (-1, -1), 0.35, border_gray),
+                ("VALIGN", (0, 0), (-1, -1), "TOP"),
+                ("TOPPADDING", (0, 0), (-1, -1), 1.8),
+                ("BOTTOMPADDING", (0, 0), (-1, -1), 1.8),
+                ("LEFTPADDING", (0, 0), (-1, -1), 3.5),
+                ("RIGHTPADDING", (0, 0), (-1, -1), 3.5),
+            ]
+        )
+    )
+    story.append(tbl)
+    story.append(Spacer(1, 6))
+    story.append(
+        Paragraph(
+            "<b>Metric & Data Cleaning Governance:</b> Raw orders (813,135) deduplicated on order_id to 811,935 unique orders; "
+            "369 city aliases normalized to 9 official cities; GMV measured on 766,975 delivered orders (items_value_inr); "
+            "ad attribution uses 24-hour same-restaurant last-click matching (reproducing Sales' 3.12x naive ROAS vs 0.70x causal DiD iROAS). "
+            "All SQL queries are published in sql/business_questions.sql, sql/incrementality.sql, and sql/week21_analysis.sql.",
+            s_note,
+        )
+    )
+    doc.build(story)
+
+    writer = PdfWriter()
+    for page in PdfReader(str(memo_pdf)).pages:
+        writer.add_page(page)
+    for page in PdfReader(str(appendix_path)).pages:
+        writer.add_page(page)
+    with open(output_path, "wb") as fh:
+        writer.write(fh)
+    if appendix_path.exists():
+        appendix_path.unlink()
+    return output_path
+
+
 if __name__ == "__main__":
     p = generate_cfo_memo_pdf()
+    p_full = generate_full_report_pdf(p)
     print(f"Generated 1-page CFO memo: {p}")
+    print(f"Generated full report PDF: {p_full}")
