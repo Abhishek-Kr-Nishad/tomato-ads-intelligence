@@ -1,0 +1,1144 @@
+{
+  "spend_summary": {
+    "total_ad_spend_inr": 7774394.020000001,
+    "early_w9_16_spend_inr": 1905952.8299999998,
+    "early_w9_26_spend_inr": 4278467.630000001,
+    "late_w17_26_spend_inr": 3495588.42
+  },
+  "naive_attribution": {
+    "attributed_orders_24h": 42176,
+    "attributed_gmv_24h_inr": 24289200.0,
+    "naive_roas": 3.1242563648709942,
+    "sales_claimed_roas": 3.0
+  },
+  "clean_did_w1_16": {
+    "att_city_week_gmv_inr": 33289.967889665786,
+    "se_hc1_gmv": 12880.675349751888,
+    "p_hc1_gmv": 0.009752332452652529,
+    "se_cluster_gmv": 16648.996707529554,
+    "p_cluster_gmv": 0.04555234088365152,
+    "ci_95_hc1_gmv": [
+      8044.308107599223,
+      58535.62767173235
+    ],
+    "att_city_week_orders": 67.52789110134347,
+    "se_hc1_orders": 19.116273320650333,
+    "p_hc1_orders": 0.00041167827620235733,
+    "se_cluster_orders": 24.52718842431993,
+    "p_cluster_orders": 0.005901850692837565,
+    "ci_95_hc1_orders": [
+      30.060683874244916,
+      104.99509832844203
+    ],
+    "att_city_week_sessions": 507.6685390578143,
+    "p_hc1_sessions": 5.367469742353828e-05,
+    "incremental_gmv_w9_16_inr": 1065278.9724693052,
+    "incremental_orders_w9_16": 2160.892515242991,
+    "iroas_w9_16": 0.5589220025289425,
+    "iroas_w9_16_ci_95": [
+      0.13505993190984436,
+      0.9827840731480407
+    ]
+  },
+  "full_dose_response_w1_26": {
+    "iroas": 0.6992034012506986,
+    "se_hc1": 0.14052258832392783,
+    "p_hc1": 6.499994859138099e-07,
+    "se_cluster": 0.2107319253012208,
+    "p_cluster": 0.0009067238180463429,
+    "iroas_ci_95_hc1": [
+      0.4237841891214513,
+      0.9746226133799458
+    ],
+    "iroas_ci_95_cluster": [
+      0.2861764172675208,
+      1.1122303852338764
+    ],
+    "orders_per_inr_spend": 0.0013200978543071137,
+    "orders_per_inr_ci_95_hc1": [
+      0.0009286287814640505,
+      0.0017115669271501768
+    ],
+    "incremental_gmv_6m_inr": 5435882.741447093,
+    "incremental_gmv_6m_ci_95_hc1": [
+      3294665.265676361,
+      7577100.217217824
+    ],
+    "incremental_orders_6m": 10262.960864340057,
+    "incremental_orders_6m_ci_95_hc1": [
+      7219.5260454140025,
+      13306.395683266113
+    ],
+    "incremental_share_of_attributed_orders": 0.24333651518256963,
+    "overstatement_ratio_naive_vs_inc": 4.468308305254934
+  },
+  "adopter_panel_w1_26": {
+    "iroas": 0.7053320143966937,
+    "se_cluster": 0.08485879677626681,
+    "p_cluster": 9.423622612198854e-17,
+    "ci_95_cluster": [
+      0.5390118289438071,
+      0.8716521998495803
+    ],
+    "orders_per_inr_spend": 0.0012752474839920795,
+    "implied_incremental_orders_6m": 9914.27641356807,
+    "implied_incremental_gmv_6m_inr": 5483528.99484021
+  },
+  "parallel_trends_diagnostics": {
+    "pre_trend_f_stat_gmv": 0.47398364860189063,
+    "pre_trend_p_value_gmv": 0.8514563752496936,
+    "pre_trend_f_stat_orders": 0.389750837750419,
+    "pre_trend_p_value_orders": 0.9064930134617556,
+    "parallel_trends_credible": true,
+    "selection_bias_placebo_gmv_per_rest_wk": 745.9277824182334,
+    "selection_bias_placebo_p_value": 2.462203918699547e-05,
+    "non_adopter_spillover_gmv_per_rest_wk": 147.40915214898618,
+    "non_adopter_spillover_p_value": 0.2973754095471157,
+    "event_study": [
+      {
+        "rel_week": 1,
+        "event_time": -8,
+        "gmv_coef": -9474.822252331636,
+        "gmv_ci_low": -98632.89359002847,
+        "gmv_ci_high": 79683.2490853652,
+        "gmv_p": 0.8350062549297781,
+        "orders_coef": 12.32193689770294,
+        "orders_ci_low": -119.38359989759913,
+        "orders_ci_high": 144.027473693005
+      },
+      {
+        "rel_week": 2,
+        "event_time": -7,
+        "gmv_coef": -5004.357131387278,
+        "gmv_ci_low": -88136.6116718999,
+        "gmv_ci_high": 78127.89740912533,
+        "gmv_p": 0.9060795365393028,
+        "orders_coef": 20.52560847944416,
+        "orders_ci_low": -110.5561876542835,
+        "orders_ci_high": 151.6074046131718
+      },
+      {
+        "rel_week": 3,
+        "event_time": -6,
+        "gmv_coef": -19962.731893005817,
+        "gmv_ci_low": -105283.03720592495,
+        "gmv_ci_high": 65357.57341991331,
+        "gmv_p": 0.646535381195086,
+        "orders_coef": 42.22974418517521,
+        "orders_ci_low": -84.98539135335753,
+        "orders_ci_high": 169.44487972370794
+      },
+      {
+        "rel_week": 4,
+        "event_time": -5,
+        "gmv_coef": 26411.47938371922,
+        "gmv_ci_low": -70327.62871059531,
+        "gmv_ci_high": 123150.58747803376,
+        "gmv_p": 0.5925774818727022,
+        "orders_coef": 60.05245462285385,
+        "orders_ci_low": -107.63144635958983,
+        "orders_ci_high": 227.73635560529752
+      },
+      {
+        "rel_week": 5,
+        "event_time": -4,
+        "gmv_coef": 26854.79123255994,
+        "gmv_ci_low": -74024.67536539739,
+        "gmv_ci_high": 127734.25783051728,
+        "gmv_p": 0.6018405278424168,
+        "orders_coef": 81.79509075428928,
+        "orders_ci_low": -63.46105890979214,
+        "orders_ci_high": 227.0512404183707
+      },
+      {
+        "rel_week": 6,
+        "event_time": -3,
+        "gmv_coef": 11174.930829067624,
+        "gmv_ci_low": -101424.69287070395,
+        "gmv_ci_high": 123774.5545288392,
+        "gmv_p": 0.8457716355087845,
+        "orders_coef": 54.65966378342396,
+        "orders_ci_low": -101.89674210356094,
+        "orders_ci_high": 211.21606967040884
+      },
+      {
+        "rel_week": 7,
+        "event_time": -2,
+        "gmv_coef": 14408.65201746212,
+        "gmv_ci_low": -71195.86313377955,
+        "gmv_ci_high": 100013.1671687038,
+        "gmv_p": 0.7414798533715582,
+        "orders_coef": 51.27713485432366,
+        "orders_ci_low": -69.37682420553504,
+        "orders_ci_high": 171.93109391418238
+      },
+      {
+        "rel_week": 8,
+        "event_time": -1,
+        "gmv_coef": 0.0,
+        "gmv_ci_low": 0.0,
+        "gmv_ci_high": 0.0,
+        "gmv_p": 1.0,
+        "orders_coef": 0.0,
+        "orders_ci_low": 0.0,
+        "orders_ci_high": 0.0
+      },
+      {
+        "rel_week": 9,
+        "event_time": 0,
+        "gmv_coef": 50469.52395361378,
+        "gmv_ci_low": -39731.82737016276,
+        "gmv_ci_high": 140670.87527739033,
+        "gmv_p": 0.27279860372833253,
+        "orders_coef": 84.90544525737978,
+        "orders_ci_low": -40.78973067428406,
+        "orders_ci_high": 210.60062118904364
+      },
+      {
+        "rel_week": 10,
+        "event_time": 1,
+        "gmv_coef": 1567.0226287611904,
+        "gmv_ci_low": -80235.56299515879,
+        "gmv_ci_high": 83369.60825268117,
+        "gmv_p": 0.9700501697808481,
+        "orders_coef": 69.5073955062756,
+        "orders_ci_low": -50.6519057718706,
+        "orders_ci_high": 189.6666967844218
+      },
+      {
+        "rel_week": 11,
+        "event_time": 2,
+        "gmv_coef": 9451.829880524587,
+        "gmv_ci_low": -72604.82348105604,
+        "gmv_ci_high": 91508.48324210521,
+        "gmv_p": 0.8213867992749156,
+        "orders_coef": 87.11040568569265,
+        "orders_ci_low": -29.239807060482633,
+        "orders_ci_high": 203.46061843186794
+      },
+      {
+        "rel_week": 12,
+        "event_time": 3,
+        "gmv_coef": 92808.953206064,
+        "gmv_ci_low": 3767.813794004149,
+        "gmv_ci_high": 181850.09261812386,
+        "gmv_p": 0.04106226936698196,
+        "orders_coef": 176.59975849627403,
+        "orders_ci_low": 40.5194483075166,
+        "orders_ci_high": 312.6800686850315
+      },
+      {
+        "rel_week": 13,
+        "event_time": 4,
+        "gmv_coef": 45575.932781300595,
+        "gmv_ci_low": -36122.63842304215,
+        "gmv_ci_high": 127274.50398564334,
+        "gmv_p": 0.274229123539655,
+        "orders_coef": 89.13993420782185,
+        "orders_ci_low": -30.735634279386034,
+        "orders_ci_high": 209.01550269502974
+      },
+      {
+        "rel_week": 14,
+        "event_time": 5,
+        "gmv_coef": 82100.16851354616,
+        "gmv_ci_low": -9769.4399686314,
+        "gmv_ci_high": 173969.77699572372,
+        "gmv_p": 0.07985278876946085,
+        "orders_coef": 149.3738664415189,
+        "orders_ci_low": 9.889119852994412,
+        "orders_ci_high": 288.85861303004344
+      },
+      {
+        "rel_week": 15,
+        "event_time": 6,
+        "gmv_coef": 25654.22691961944,
+        "gmv_ci_low": -62307.758674608005,
+        "gmv_ci_high": 113616.21251384688,
+        "gmv_p": 0.5675753553671405,
+        "orders_coef": 126.8818382094356,
+        "orders_ci_low": -8.041164135230517,
+        "orders_ci_high": 261.8048405541017
+      },
+      {
+        "rel_week": 16,
+        "event_time": 7,
+        "gmv_coef": 16327.491026793914,
+        "gmv_ci_low": -75416.16947795004,
+        "gmv_ci_high": 108071.15153153786,
+        "gmv_p": 0.7272304157311149,
+        "orders_coef": 96.3393872635222,
+        "orders_ci_low": -44.33976265307636,
+        "orders_ci_high": 237.01853718012075
+      }
+    ]
+  },
+  "heterogeneity": {
+    "by_city": [
+      {
+        "segment": "Delhi",
+        "iroas": 1.2530815625359832,
+        "se": 0.3077195775187335,
+        "p_value": 4.658032894969544e-05,
+        "ci_low": 0.6499622732613842,
+        "ci_high": 1.8562008518105824
+      },
+      {
+        "segment": "Jaipur",
+        "iroas": 0.8538761922528616,
+        "se": 0.30876215027843384,
+        "p_value": 0.005683872864591108,
+        "ci_low": 0.24871349791798747,
+        "ci_high": 1.4590388865877357
+      },
+      {
+        "segment": "Ahmedabad",
+        "iroas": 0.833188453929169,
+        "se": 0.1854414652942045,
+        "p_value": 7.022687298769203e-06,
+        "ci_low": 0.46972986071219375,
+        "ci_high": 1.1966470471461441
+      },
+      {
+        "segment": "Hyderabad",
+        "iroas": 0.671632331039821,
+        "se": 0.14913868874207664,
+        "p_value": 6.687239371370772e-06,
+        "ci_low": 0.3793258724038216,
+        "ci_high": 0.9639387896758205
+      },
+      {
+        "segment": "Kolkata",
+        "iroas": 0.6686643708218211,
+        "se": 0.19371209910232998,
+        "p_value": 0.0005567650145100048,
+        "ci_low": 0.2889956332116006,
+        "ci_high": 1.0483331084320415
+      },
+      {
+        "segment": "Bengaluru",
+        "iroas": 0.6646584479950695,
+        "se": 0.17476281134950444,
+        "p_value": 0.00014283721590429608,
+        "ci_low": 0.3221296319130729,
+        "ci_high": 1.007187264077066
+      },
+      {
+        "segment": "Chennai",
+        "iroas": 0.6135481218066396,
+        "se": 0.17464175153373634,
+        "p_value": 0.00044277537148260814,
+        "ci_low": 0.27125657860352365,
+        "ci_high": 0.9558396650097556
+      },
+      {
+        "segment": "Pune",
+        "iroas": 0.5019570362661802,
+        "se": 0.1858860011079004,
+        "p_value": 0.006926681805600653,
+        "ci_low": 0.13762716886452275,
+        "ci_high": 0.8662869036678376
+      },
+      {
+        "segment": "Mumbai",
+        "iroas": 0.37946723886068107,
+        "se": 0.16898576803499024,
+        "p_value": 0.024732372873926236,
+        "ci_low": 0.04826121961226032,
+        "ci_high": 0.7106732581091018
+      }
+    ],
+    "by_cuisine": [
+      {
+        "segment": "Pizza",
+        "iroas": 1.1194385252131982,
+        "se": 0.34882626871973466,
+        "p_value": 0.0013312442888954393,
+        "ci_low": 0.43575160166102744,
+        "ci_high": 1.803125448765369
+      },
+      {
+        "segment": "Healthy",
+        "iroas": 0.8867234777771351,
+        "se": 0.18021425904283192,
+        "p_value": 8.637428389518647e-07,
+        "ci_low": 0.5335100205526129,
+        "ci_high": 1.2399369350016574
+      },
+      {
+        "segment": "North Indian",
+        "iroas": 0.8695756197406871,
+        "se": 0.1650458361745306,
+        "p_value": 1.3739953835358998e-07,
+        "ci_low": 0.546091725040309,
+        "ci_high": 1.1930595144410652
+      },
+      {
+        "segment": "Chinese",
+        "iroas": 0.862831421452878,
+        "se": 0.174175835618604,
+        "p_value": 7.277980107195991e-07,
+        "ci_low": 0.5214530566632454,
+        "ci_high": 1.2042097862425105
+      },
+      {
+        "segment": "Biryani",
+        "iroas": 0.8516700234093859,
+        "se": 0.20578744547466346,
+        "p_value": 3.494456105404816e-05,
+        "ci_low": 0.4483340418085454,
+        "ci_high": 1.2550060050102263
+      },
+      {
+        "segment": "South Indian",
+        "iroas": 0.5379539567230899,
+        "se": 0.14999498056625352,
+        "p_value": 0.00033517211067179823,
+        "ci_low": 0.24396919695144764,
+        "ci_high": 0.8319387164947321
+      },
+      {
+        "segment": "Desserts",
+        "iroas": 0.3306678038233132,
+        "se": 0.1307141494262837,
+        "p_value": 0.011415954277300877,
+        "ci_low": 0.07447277867801017,
+        "ci_high": 0.5868628289686162
+      },
+      {
+        "segment": "Street Food",
+        "iroas": 0.2928349921879675,
+        "se": 0.11299106548031018,
+        "p_value": 0.009551272154110422,
+        "ci_low": 0.07137657327175259,
+        "ci_high": 0.5142934111041824
+      }
+    ],
+    "by_rating_band": [
+      {
+        "segment": "High (>=4.2)",
+        "iroas": 0.8133083828117296,
+        "se": 0.11372837021537997,
+        "p_value": 8.594508746609701e-13,
+        "ci_low": 0.590404873169147,
+        "ci_high": 1.036211892454312
+      },
+      {
+        "segment": "Mid (3.8-4.1)",
+        "iroas": 0.6330381355767425,
+        "se": 0.1053093183125902,
+        "p_value": 1.8412525532547586e-09,
+        "ci_low": 0.4266356644476013,
+        "ci_high": 0.8394406067058837
+      },
+      {
+        "segment": "Low (<=3.7)",
+        "iroas": 0.03145667626697613,
+        "se": 0.12242535470712415,
+        "p_value": 0.7972206418635561,
+        "ci_low": -0.2084926097535284,
+        "ci_high": 0.27140596228748065
+      }
+    ],
+    "by_objective": [
+      {
+        "segment": "visibility",
+        "iroas": 0.8218728680089723,
+        "se": 0.16914131129470883,
+        "p_value": 1.1792647280138293e-06,
+        "ci_low": 0.49036198957346516,
+        "ci_high": 1.1533837464444794
+      },
+      {
+        "segment": "orders",
+        "iroas": 0.6714428093166073,
+        "se": 0.08779550658528126,
+        "p_value": 2.0444081519162397e-14,
+        "ci_low": 0.4993667784050069,
+        "ci_high": 0.8435188402282077
+      }
+    ]
+  },
+  "claim_evaluation": {
+    "sales_claim_3x_supported": false,
+    "verdict": "Boost generates statistically significant positive incremental orders (~10,261 orders; p < 0.001) and incremental GMV (~INR 5.44M), but Incremental ROAS is ~0.70x (95% CI: 0.42x-0.97x; 0.56x in clean W1-16 DiD) -- far below break-even (1.0x) and Sales' claimed 3.0x (3.12x naive ROAS). Roughly 76%-82% of attributed orders are organic baseline."
+  },
+  "cohort_weekly": [
+    {
+      "rel_week": 1,
+      "week_start_date": "2026-04-06",
+      "launch_cohort": "Late (Jul 27)",
+      "is_early_cohort": false,
+      "cities": 5,
+      "delivered_orders": 15910,
+      "delivered_gmv_inr": 9086248.0,
+      "sessions": 93724,
+      "ad_spend_inr": 0.0,
+      "avg_gmv_per_city": 1817249.6,
+      "avg_orders_per_city": 3182.0
+    },
+    {
+      "rel_week": 1,
+      "week_start_date": "2026-04-06",
+      "launch_cohort": "Early (Jun 1)",
+      "is_early_cohort": true,
+      "cities": 4,
+      "delivered_orders": 12714,
+      "delivered_gmv_inr": 7286378.0,
+      "sessions": 74788,
+      "ad_spend_inr": 0.0,
+      "avg_gmv_per_city": 1821594.5,
+      "avg_orders_per_city": 3178.5
+    },
+    {
+      "rel_week": 2,
+      "week_start_date": "2026-04-13",
+      "launch_cohort": "Late (Jul 27)",
+      "is_early_cohort": false,
+      "cities": 5,
+      "delivered_orders": 15960,
+      "delivered_gmv_inr": 9163072.0,
+      "sessions": 93810,
+      "ad_spend_inr": 0.0,
+      "avg_gmv_per_city": 1832614.4,
+      "avg_orders_per_city": 3192.0
+    },
+    {
+      "rel_week": 2,
+      "week_start_date": "2026-04-13",
+      "launch_cohort": "Early (Jun 1)",
+      "is_early_cohort": true,
+      "cities": 4,
+      "delivered_orders": 12784,
+      "delivered_gmv_inr": 7363930.0,
+      "sessions": 75446,
+      "ad_spend_inr": 0.0,
+      "avg_gmv_per_city": 1840982.5,
+      "avg_orders_per_city": 3196.0
+    },
+    {
+      "rel_week": 3,
+      "week_start_date": "2026-04-20",
+      "launch_cohort": "Late (Jul 27)",
+      "is_early_cohort": false,
+      "cities": 5,
+      "delivered_orders": 15846,
+      "delivered_gmv_inr": 9193027.0,
+      "sessions": 93118,
+      "ad_spend_inr": 0.0,
+      "avg_gmv_per_city": 1838605.4,
+      "avg_orders_per_city": 3169.2
+    },
+    {
+      "rel_week": 3,
+      "week_start_date": "2026-04-20",
+      "launch_cohort": "Early (Jun 1)",
+      "is_early_cohort": true,
+      "cities": 4,
+      "delivered_orders": 12778,
+      "delivered_gmv_inr": 7327033.0,
+      "sessions": 75188,
+      "ad_spend_inr": 0.0,
+      "avg_gmv_per_city": 1831758.25,
+      "avg_orders_per_city": 3194.5
+    },
+    {
+      "rel_week": 4,
+      "week_start_date": "2026-04-27",
+      "launch_cohort": "Late (Jul 27)",
+      "is_early_cohort": false,
+      "cities": 5,
+      "delivered_orders": 15669,
+      "delivered_gmv_inr": 8966503.0,
+      "sessions": 92579,
+      "ad_spend_inr": 0.0,
+      "avg_gmv_per_city": 1793300.6,
+      "avg_orders_per_city": 3133.8
+    },
+    {
+      "rel_week": 4,
+      "week_start_date": "2026-04-27",
+      "launch_cohort": "Early (Jun 1)",
+      "is_early_cohort": true,
+      "cities": 4,
+      "delivered_orders": 12711,
+      "delivered_gmv_inr": 7333414.0,
+      "sessions": 75014,
+      "ad_spend_inr": 0.0,
+      "avg_gmv_per_city": 1833353.5,
+      "avg_orders_per_city": 3177.75
+    },
+    {
+      "rel_week": 5,
+      "week_start_date": "2026-05-04",
+      "launch_cohort": "Late (Jul 27)",
+      "is_early_cohort": false,
+      "cities": 5,
+      "delivered_orders": 15966,
+      "delivered_gmv_inr": 9139786.0,
+      "sessions": 94061,
+      "ad_spend_inr": 0.0,
+      "avg_gmv_per_city": 1827957.2,
+      "avg_orders_per_city": 3193.2
+    },
+    {
+      "rel_week": 5,
+      "week_start_date": "2026-05-04",
+      "launch_cohort": "Early (Jun 1)",
+      "is_early_cohort": true,
+      "cities": 4,
+      "delivered_orders": 13035,
+      "delivered_gmv_inr": 7473451.0,
+      "sessions": 76377,
+      "ad_spend_inr": 0.0,
+      "avg_gmv_per_city": 1868362.75,
+      "avg_orders_per_city": 3258.75
+    },
+    {
+      "rel_week": 6,
+      "week_start_date": "2026-05-11",
+      "launch_cohort": "Late (Jul 27)",
+      "is_early_cohort": false,
+      "cities": 5,
+      "delivered_orders": 15972,
+      "delivered_gmv_inr": 9167231.0,
+      "sessions": 93625,
+      "ad_spend_inr": 0.0,
+      "avg_gmv_per_city": 1833446.2,
+      "avg_orders_per_city": 3194.4
+    },
+    {
+      "rel_week": 6,
+      "week_start_date": "2026-05-11",
+      "launch_cohort": "Early (Jun 1)",
+      "is_early_cohort": true,
+      "cities": 4,
+      "delivered_orders": 12932,
+      "delivered_gmv_inr": 7433159.0,
+      "sessions": 75816,
+      "ad_spend_inr": 0.0,
+      "avg_gmv_per_city": 1858289.75,
+      "avg_orders_per_city": 3233.0
+    },
+    {
+      "rel_week": 7,
+      "week_start_date": "2026-05-18",
+      "launch_cohort": "Late (Jul 27)",
+      "is_early_cohort": false,
+      "cities": 5,
+      "delivered_orders": 15944,
+      "delivered_gmv_inr": 9095841.0,
+      "sessions": 93918,
+      "ad_spend_inr": 0.0,
+      "avg_gmv_per_city": 1819168.2,
+      "avg_orders_per_city": 3188.8
+    },
+    {
+      "rel_week": 7,
+      "week_start_date": "2026-05-18",
+      "launch_cohort": "Early (Jun 1)",
+      "is_early_cohort": true,
+      "cities": 4,
+      "delivered_orders": 12892,
+      "delivered_gmv_inr": 7386395.0,
+      "sessions": 75220,
+      "ad_spend_inr": 0.0,
+      "avg_gmv_per_city": 1846598.75,
+      "avg_orders_per_city": 3223.0
+    },
+    {
+      "rel_week": 8,
+      "week_start_date": "2026-05-25",
+      "launch_cohort": "Late (Jul 27)",
+      "is_early_cohort": false,
+      "cities": 5,
+      "delivered_orders": 16022,
+      "delivered_gmv_inr": 9151124.0,
+      "sessions": 94656,
+      "ad_spend_inr": 0.0,
+      "avg_gmv_per_city": 1830224.8,
+      "avg_orders_per_city": 3204.4
+    },
+    {
+      "rel_week": 8,
+      "week_start_date": "2026-05-25",
+      "launch_cohort": "Early (Jun 1)",
+      "is_early_cohort": true,
+      "cities": 4,
+      "delivered_orders": 12753,
+      "delivered_gmv_inr": 7375344.0,
+      "sessions": 74751,
+      "ad_spend_inr": 51.53,
+      "avg_gmv_per_city": 1843836.0,
+      "avg_orders_per_city": 3188.25
+    },
+    {
+      "rel_week": 9,
+      "week_start_date": "2026-06-01",
+      "launch_cohort": "Late (Jul 27)",
+      "is_early_cohort": false,
+      "cities": 5,
+      "delivered_orders": 16041,
+      "delivered_gmv_inr": 9219675.0,
+      "sessions": 95032,
+      "ad_spend_inr": 0.0,
+      "avg_gmv_per_city": 1843935.0,
+      "avg_orders_per_city": 3208.2
+    },
+    {
+      "rel_week": 9,
+      "week_start_date": "2026-06-01",
+      "launch_cohort": "Early (Jun 1)",
+      "is_early_cohort": true,
+      "cities": 4,
+      "delivered_orders": 13085,
+      "delivered_gmv_inr": 7617557.0,
+      "sessions": 77274,
+      "ad_spend_inr": 51441.0,
+      "avg_gmv_per_city": 1904389.25,
+      "avg_orders_per_city": 3271.25
+    },
+    {
+      "rel_week": 10,
+      "week_start_date": "2026-06-08",
+      "launch_cohort": "Late (Jul 27)",
+      "is_early_cohort": false,
+      "cities": 5,
+      "delivered_orders": 15972,
+      "delivered_gmv_inr": 9235313.0,
+      "sessions": 94745,
+      "ad_spend_inr": 0.0,
+      "avg_gmv_per_city": 1847062.6,
+      "avg_orders_per_city": 3194.4
+    },
+    {
+      "rel_week": 10,
+      "week_start_date": "2026-06-08",
+      "launch_cohort": "Early (Jun 1)",
+      "is_early_cohort": true,
+      "cities": 4,
+      "delivered_orders": 13047,
+      "delivered_gmv_inr": 7484539.0,
+      "sessions": 77117,
+      "ad_spend_inr": 141155.66999999998,
+      "avg_gmv_per_city": 1871134.75,
+      "avg_orders_per_city": 3261.75
+    },
+    {
+      "rel_week": 11,
+      "week_start_date": "2026-06-15",
+      "launch_cohort": "Late (Jul 27)",
+      "is_early_cohort": false,
+      "cities": 5,
+      "delivered_orders": 16169,
+      "delivered_gmv_inr": 9310145.0,
+      "sessions": 95049,
+      "ad_spend_inr": 0.0,
+      "avg_gmv_per_city": 1862029.0,
+      "avg_orders_per_city": 3233.8
+    },
+    {
+      "rel_week": 11,
+      "week_start_date": "2026-06-15",
+      "launch_cohort": "Early (Jun 1)",
+      "is_early_cohort": true,
+      "cities": 4,
+      "delivered_orders": 13166,
+      "delivered_gmv_inr": 7506654.0,
+      "sessions": 77681,
+      "ad_spend_inr": 257760.24999999997,
+      "avg_gmv_per_city": 1876663.5,
+      "avg_orders_per_city": 3291.5
+    },
+    {
+      "rel_week": 12,
+      "week_start_date": "2026-06-22",
+      "launch_cohort": "Late (Jul 27)",
+      "is_early_cohort": false,
+      "cities": 5,
+      "delivered_orders": 16432,
+      "delivered_gmv_inr": 9411760.0,
+      "sessions": 97159,
+      "ad_spend_inr": 0.0,
+      "avg_gmv_per_city": 1882352.0,
+      "avg_orders_per_city": 3286.4
+    },
+    {
+      "rel_week": 12,
+      "week_start_date": "2026-06-22",
+      "launch_cohort": "Early (Jun 1)",
+      "is_early_cohort": true,
+      "cities": 4,
+      "delivered_orders": 13355,
+      "delivered_gmv_inr": 7698347.0,
+      "sessions": 78839,
+      "ad_spend_inr": 303840.97000000003,
+      "avg_gmv_per_city": 1924586.75,
+      "avg_orders_per_city": 3338.75
+    },
+    {
+      "rel_week": 13,
+      "week_start_date": "2026-06-29",
+      "launch_cohort": "Late (Jul 27)",
+      "is_early_cohort": false,
+      "cities": 5,
+      "delivered_orders": 16225,
+      "delivered_gmv_inr": 9342638.0,
+      "sessions": 94590,
+      "ad_spend_inr": 0.0,
+      "avg_gmv_per_city": 1868527.6,
+      "avg_orders_per_city": 3245.0
+    },
+    {
+      "rel_week": 13,
+      "week_start_date": "2026-06-29",
+      "launch_cohort": "Early (Jun 1)",
+      "is_early_cohort": true,
+      "cities": 4,
+      "delivered_orders": 13289,
+      "delivered_gmv_inr": 7721690.0,
+      "sessions": 78350,
+      "ad_spend_inr": 299575.4,
+      "avg_gmv_per_city": 1930422.5,
+      "avg_orders_per_city": 3322.25
+    },
+    {
+      "rel_week": 14,
+      "week_start_date": "2026-07-06",
+      "launch_cohort": "Late (Jul 27)",
+      "is_early_cohort": false,
+      "cities": 5,
+      "delivered_orders": 16164,
+      "delivered_gmv_inr": 9163007.0,
+      "sessions": 95002,
+      "ad_spend_inr": 0.0,
+      "avg_gmv_per_city": 1832601.4,
+      "avg_orders_per_city": 3232.8
+    },
+    {
+      "rel_week": 14,
+      "week_start_date": "2026-07-06",
+      "launch_cohort": "Early (Jun 1)",
+      "is_early_cohort": true,
+      "cities": 4,
+      "delivered_orders": 13538,
+      "delivered_gmv_inr": 7760226.0,
+      "sessions": 79499,
+      "ad_spend_inr": 294717.61000000004,
+      "avg_gmv_per_city": 1940056.5,
+      "avg_orders_per_city": 3384.5
+    },
+    {
+      "rel_week": 15,
+      "week_start_date": "2026-07-13",
+      "launch_cohort": "Late (Jul 27)",
+      "is_early_cohort": false,
+      "cities": 5,
+      "delivered_orders": 16089,
+      "delivered_gmv_inr": 9290112.0,
+      "sessions": 94214,
+      "ad_spend_inr": 0.0,
+      "avg_gmv_per_city": 1858022.4,
+      "avg_orders_per_city": 3217.8
+    },
+    {
+      "rel_week": 15,
+      "week_start_date": "2026-07-13",
+      "launch_cohort": "Early (Jun 1)",
+      "is_early_cohort": true,
+      "cities": 4,
+      "delivered_orders": 13341,
+      "delivered_gmv_inr": 7606232.0,
+      "sessions": 78980,
+      "ad_spend_inr": 284208.32,
+      "avg_gmv_per_city": 1901558.0,
+      "avg_orders_per_city": 3335.25
+    },
+    {
+      "rel_week": 16,
+      "week_start_date": "2026-07-20",
+      "launch_cohort": "Late (Jul 27)",
+      "is_early_cohort": false,
+      "cities": 5,
+      "delivered_orders": 16189,
+      "delivered_gmv_inr": 9333541.0,
+      "sessions": 94868,
+      "ad_spend_inr": 286.44000000000005,
+      "avg_gmv_per_city": 1866708.2,
+      "avg_orders_per_city": 3237.8
+    },
+    {
+      "rel_week": 16,
+      "week_start_date": "2026-07-20",
+      "launch_cohort": "Early (Jun 1)",
+      "is_early_cohort": true,
+      "cities": 4,
+      "delivered_orders": 13263,
+      "delivered_gmv_inr": 7580894.0,
+      "sessions": 78305,
+      "ad_spend_inr": 273253.61000000004,
+      "avg_gmv_per_city": 1895223.5,
+      "avg_orders_per_city": 3315.75
+    },
+    {
+      "rel_week": 17,
+      "week_start_date": "2026-07-27",
+      "launch_cohort": "Late (Jul 27)",
+      "is_early_cohort": false,
+      "cities": 5,
+      "delivered_orders": 16371,
+      "delivered_gmv_inr": 9354164.0,
+      "sessions": 96455,
+      "ad_spend_inr": 101873.15999999999,
+      "avg_gmv_per_city": 1870832.8,
+      "avg_orders_per_city": 3274.2
+    },
+    {
+      "rel_week": 17,
+      "week_start_date": "2026-07-27",
+      "launch_cohort": "Early (Jun 1)",
+      "is_early_cohort": true,
+      "cities": 4,
+      "delivered_orders": 13325,
+      "delivered_gmv_inr": 7597137.0,
+      "sessions": 78656,
+      "ad_spend_inr": 256109.56,
+      "avg_gmv_per_city": 1899284.25,
+      "avg_orders_per_city": 3331.25
+    },
+    {
+      "rel_week": 18,
+      "week_start_date": "2026-08-03",
+      "launch_cohort": "Late (Jul 27)",
+      "is_early_cohort": false,
+      "cities": 5,
+      "delivered_orders": 16441,
+      "delivered_gmv_inr": 9441223.0,
+      "sessions": 96520,
+      "ad_spend_inr": 241603.59,
+      "avg_gmv_per_city": 1888244.6,
+      "avg_orders_per_city": 3288.2
+    },
+    {
+      "rel_week": 18,
+      "week_start_date": "2026-08-03",
+      "launch_cohort": "Early (Jun 1)",
+      "is_early_cohort": true,
+      "cities": 4,
+      "delivered_orders": 13386,
+      "delivered_gmv_inr": 7700224.0,
+      "sessions": 78479,
+      "ad_spend_inr": 245864.89,
+      "avg_gmv_per_city": 1925056.0,
+      "avg_orders_per_city": 3346.5
+    },
+    {
+      "rel_week": 19,
+      "week_start_date": "2026-08-10",
+      "launch_cohort": "Late (Jul 27)",
+      "is_early_cohort": false,
+      "cities": 5,
+      "delivered_orders": 17588,
+      "delivered_gmv_inr": 10019513.0,
+      "sessions": 104487,
+      "ad_spend_inr": 372884.69,
+      "avg_gmv_per_city": 2003902.6,
+      "avg_orders_per_city": 3517.6
+    },
+    {
+      "rel_week": 19,
+      "week_start_date": "2026-08-10",
+      "launch_cohort": "Early (Jun 1)",
+      "is_early_cohort": true,
+      "cities": 4,
+      "delivered_orders": 14172,
+      "delivered_gmv_inr": 8138956.0,
+      "sessions": 83369,
+      "ad_spend_inr": 237913.85,
+      "avg_gmv_per_city": 2034739.0,
+      "avg_orders_per_city": 3543.0
+    },
+    {
+      "rel_week": 20,
+      "week_start_date": "2026-08-17",
+      "launch_cohort": "Late (Jul 27)",
+      "is_early_cohort": false,
+      "cities": 5,
+      "delivered_orders": 16890,
+      "delivered_gmv_inr": 9663462.0,
+      "sessions": 99496,
+      "ad_spend_inr": 424904.44000000006,
+      "avg_gmv_per_city": 1932692.4,
+      "avg_orders_per_city": 3378.0
+    },
+    {
+      "rel_week": 20,
+      "week_start_date": "2026-08-17",
+      "launch_cohort": "Early (Jun 1)",
+      "is_early_cohort": true,
+      "cities": 4,
+      "delivered_orders": 13128,
+      "delivered_gmv_inr": 7585924.0,
+      "sessions": 77691,
+      "ad_spend_inr": 232455.22,
+      "avg_gmv_per_city": 1896481.0,
+      "avg_orders_per_city": 3282.0
+    },
+    {
+      "rel_week": 21,
+      "week_start_date": "2026-08-24",
+      "launch_cohort": "Late (Jul 27)",
+      "is_early_cohort": false,
+      "cities": 5,
+      "delivered_orders": 16816,
+      "delivered_gmv_inr": 9676858.0,
+      "sessions": 103396,
+      "ad_spend_inr": 423814.49,
+      "avg_gmv_per_city": 1935371.6,
+      "avg_orders_per_city": 3363.2
+    },
+    {
+      "rel_week": 21,
+      "week_start_date": "2026-08-24",
+      "launch_cohort": "Early (Jun 1)",
+      "is_early_cohort": true,
+      "cities": 4,
+      "delivered_orders": 13352,
+      "delivered_gmv_inr": 7687264.0,
+      "sessions": 78540,
+      "ad_spend_inr": 231551.67000000004,
+      "avg_gmv_per_city": 1921816.0,
+      "avg_orders_per_city": 3338.0
+    },
+    {
+      "rel_week": 22,
+      "week_start_date": "2026-08-31",
+      "launch_cohort": "Late (Jul 27)",
+      "is_early_cohort": false,
+      "cities": 5,
+      "delivered_orders": 16708,
+      "delivered_gmv_inr": 9599869.0,
+      "sessions": 98465,
+      "ad_spend_inr": 405402.93,
+      "avg_gmv_per_city": 1919973.8,
+      "avg_orders_per_city": 3341.6
+    },
+    {
+      "rel_week": 22,
+      "week_start_date": "2026-08-31",
+      "launch_cohort": "Early (Jun 1)",
+      "is_early_cohort": true,
+      "cities": 4,
+      "delivered_orders": 13306,
+      "delivered_gmv_inr": 7645827.0,
+      "sessions": 78703,
+      "ad_spend_inr": 232863.9,
+      "avg_gmv_per_city": 1911456.75,
+      "avg_orders_per_city": 3326.5
+    },
+    {
+      "rel_week": 23,
+      "week_start_date": "2026-09-07",
+      "launch_cohort": "Late (Jul 27)",
+      "is_early_cohort": false,
+      "cities": 5,
+      "delivered_orders": 16880,
+      "delivered_gmv_inr": 9681609.0,
+      "sessions": 99461,
+      "ad_spend_inr": 395952.56999999995,
+      "avg_gmv_per_city": 1936321.8,
+      "avg_orders_per_city": 3376.0
+    },
+    {
+      "rel_week": 23,
+      "week_start_date": "2026-09-07",
+      "launch_cohort": "Early (Jun 1)",
+      "is_early_cohort": true,
+      "cities": 4,
+      "delivered_orders": 13372,
+      "delivered_gmv_inr": 7696794.0,
+      "sessions": 78640,
+      "ad_spend_inr": 235997.97999999998,
+      "avg_gmv_per_city": 1924198.5,
+      "avg_orders_per_city": 3343.0
+    },
+    {
+      "rel_week": 24,
+      "week_start_date": "2026-09-14",
+      "launch_cohort": "Late (Jul 27)",
+      "is_early_cohort": false,
+      "cities": 5,
+      "delivered_orders": 16658,
+      "delivered_gmv_inr": 9539594.0,
+      "sessions": 98189,
+      "ad_spend_inr": 385549.9700000001,
+      "avg_gmv_per_city": 1907918.8,
+      "avg_orders_per_city": 3331.6
+    },
+    {
+      "rel_week": 24,
+      "week_start_date": "2026-09-14",
+      "launch_cohort": "Early (Jun 1)",
+      "is_early_cohort": true,
+      "cities": 4,
+      "delivered_orders": 13899,
+      "delivered_gmv_inr": 7917367.0,
+      "sessions": 81574,
+      "ad_spend_inr": 233089.56999999998,
+      "avg_gmv_per_city": 1979341.75,
+      "avg_orders_per_city": 3474.75
+    },
+    {
+      "rel_week": 25,
+      "week_start_date": "2026-09-21",
+      "launch_cohort": "Late (Jul 27)",
+      "is_early_cohort": false,
+      "cities": 5,
+      "delivered_orders": 16748,
+      "delivered_gmv_inr": 9630900.0,
+      "sessions": 98066,
+      "ad_spend_inr": 374316.52,
+      "avg_gmv_per_city": 1926180.0,
+      "avg_orders_per_city": 3349.6
+    },
+    {
+      "rel_week": 25,
+      "week_start_date": "2026-09-21",
+      "launch_cohort": "Early (Jun 1)",
+      "is_early_cohort": true,
+      "cities": 4,
+      "delivered_orders": 13129,
+      "delivered_gmv_inr": 7579127.0,
+      "sessions": 76978,
+      "ad_spend_inr": 232668.13999999998,
+      "avg_gmv_per_city": 1894781.75,
+      "avg_orders_per_city": 3282.25
+    },
+    {
+      "rel_week": 26,
+      "week_start_date": "2026-09-28",
+      "launch_cohort": "Late (Jul 27)",
+      "is_early_cohort": false,
+      "cities": 5,
+      "delivered_orders": 16533,
+      "delivered_gmv_inr": 9453308.0,
+      "sessions": 97217,
+      "ad_spend_inr": 369286.06,
+      "avg_gmv_per_city": 1890661.6,
+      "avg_orders_per_city": 3306.6
+    },
+    {
+      "rel_week": 26,
+      "week_start_date": "2026-09-28",
+      "launch_cohort": "Early (Jun 1)",
+      "is_early_cohort": true,
+      "cities": 4,
+      "delivered_orders": 13020,
+      "delivered_gmv_inr": 7395107.0,
+      "sessions": 76967,
+      "ad_spend_inr": 234000.02000000002,
+      "avg_gmv_per_city": 1848776.75,
+      "avg_orders_per_city": 3255.0
+    }
+  ]
+}
