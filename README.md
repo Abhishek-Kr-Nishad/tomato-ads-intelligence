@@ -140,7 +140,7 @@ uvicorn api:app --host 0.0.0.0 --port 8000
 ## 11. Deliverables & Deployment Links
 
 - **GitHub Repository:** https://github.com/Abhishek-Kr-Nishad/tomato-ads-intelligence
-- **Public Streamlit Dashboard:** Updating upon Streamlit Community Cloud deployment (no login required)
+- **Public Streamlit Dashboard:** https://tomato-ads-intelligence.streamlit.app (works without login)
 - **FastAPI Backend:** Implemented and verified locally (`api.py`); Streamlit integrates `src/ai_analyst.py` directly on Community Cloud free tier.
 - **One-Page CFO Memo PDF:** [reports/tomato_ads_cfo_memo.pdf](https://github.com/Abhishek-Kr-Nishad/tomato-ads-intelligence/blob/main/reports/tomato_ads_cfo_memo.pdf)
 - **Reproducible Business Questions:** [reports/business_questions.csv](reports/business_questions.csv) & [sql/business_questions.sql](sql/business_questions.sql)
